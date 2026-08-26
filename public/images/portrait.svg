@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" role="img" aria-label="Portrait placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17293d"/>
+      <stop offset="1" stop-color="#0a141f"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="900" fill="url(#bg)"/>
+  <g stroke="#24354a" stroke-width="1">
+    <path d="M0 225h720M0 450h720M0 675h720M180 0v900M360 0v900M540 0v900"/>
+  </g>
+  <g fill="none" stroke="#9b7c4c" stroke-opacity="0.5" stroke-width="1.5">
+    <rect x="40" y="40" width="640" height="820"/>
+  </g>
+  <g fill="#c2a678" fill-opacity="0.28">
+    <circle cx="360" cy="392" r="104"/>
+    <path d="M360 528c-116 0-210 78-210 174v98h420v-98c0-96-94-174-210-174Z"/>
+  </g>
+  <text x="360" y="812" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="6" fill="#ffffff" fill-opacity="0.5">ФОТО · PHOTO</text>
+</svg>

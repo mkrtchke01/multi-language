@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Article cover placeholder">
+  <rect width="800" height="500" fill="#101d2e"/>
+  <g stroke="#24354a" stroke-width="1">
+    <path d="M0 125h800M0 250h800M0 375h800M200 0v500M400 0v500M600 0v500"/>
+  </g>
+  <rect x="28" y="28" width="744" height="444" fill="none" stroke="#9b7c4c" stroke-opacity="0.45"/>
+  <text x="64" y="126" font-family="Georgia, 'Times New Roman', serif" font-size="132" fill="#ffffff" fill-opacity="0.1">09</text>
+  <path d="M64 300h72" stroke="#c2a678" stroke-width="2"/>
+  <text x="64" y="352" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#ffffff" fill-opacity="0.85">VC.ru</text>
+  <text x="64" y="392" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="4" fill="#c2a678" fill-opacity="0.85">ОБЛОЖКА СТАТЬИ</text>
+</svg>

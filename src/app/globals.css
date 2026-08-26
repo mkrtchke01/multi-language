@@ -1,0 +1,88 @@
+@import 'tailwindcss';
+
+/*
+  Дизайн-система лендинга: строгая корпоративная палитра, тонкие линии,
+  никакой декоративной анимации. Все токены объявлены здесь, чтобы правки
+  оформления не расползались по компонентам.
+*/
+@theme {
+  --color-ink: #0e1319;
+  --color-ink-soft: #3a444f;
+  --color-ink-muted: #6b7683;
+
+  --color-navy: #101d2e;
+  --color-navy-deep: #0a141f;
+  --color-navy-line: #24354a;
+
+  --color-paper: #ffffff;
+  --color-paper-tinted: #f6f6f3;
+  --color-paper-line: #e2e1dc;
+
+  --color-brass: #8a6d3f;
+  --color-brass-light: #c2a678;
+
+  --font-sans: var(--font-inter), 'Segoe UI', system-ui, sans-serif;
+  --font-serif: var(--font-serif-display), 'Times New Roman', Georgia, serif;
+
+  --spacing-section: 6.5rem;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    /* Отступ, чтобы фиксированная шапка не перекрывала цель анкорной ссылки. */
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: 'kern' 1, 'liga' 1;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: var(--color-navy);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brass);
+    outline-offset: 3px;
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  max-width: 76rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+
+  @media (min-width: 768px) {
+    padding-inline: 2.5rem;
+  }
+}
+
+/* Надзаголовок секции: капитель с брассовой линией слева. */
+@utility eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}

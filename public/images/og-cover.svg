@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Open Graph cover">
+  <rect width="1200" height="630" fill="#101d2e"/>
+  <g stroke="#24354a" stroke-width="1">
+    <path d="M0 210h1200M0 420h1200M300 0v630M600 0v630M900 0v630"/>
+  </g>
+  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#9b7c4c" stroke-opacity="0.45"/>
+  <path d="M96 250h84" stroke="#c2a678" stroke-width="2"/>
+  <text x="96" y="222" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="6" fill="#c2a678">СИСТЕМЫ УПРАВЛЕНИЯ БИЗНЕСОМ</text>
+  <text x="96" y="352" font-family="Georgia, 'Times New Roman', serif" font-size="66" fill="#ffffff">Шелгунов</text>
+  <text x="96" y="432" font-family="Georgia, 'Times New Roman', serif" font-size="66" fill="#ffffff">Дмитрий Юрьевич</text>
+  <text x="96" y="510" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ffffff" fill-opacity="0.6">Антикризисный менеджмент · Корпоративная культура</text>
+</svg>

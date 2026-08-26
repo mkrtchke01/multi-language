@@ -1,0 +1,267 @@
+{
+  "locale": "en",
+  "seo": {
+    "title": "Dmitry Shelgunov — Business Management Systems and Turnaround Management Expert",
+    "description": "Dmitry Y. Shelgunov — expert in building business management systems, turnaround management and corporate culture. Business process reengineering, lean manufacturing, headcount optimisation.",
+    "keywords": "Dmitry Shelgunov, Shelgunov Dmitry Yurievich, turnaround management, business management systems, business process reengineering, lean manufacturing, headcount optimisation, corporate culture",
+    "ogTitle": "Dmitry Y. Shelgunov",
+    "ogDescription": "Business management systems, turnaround management, corporate culture design."
+  },
+  "nav": {
+    "brand": "D. Y. Shelgunov",
+    "items": [
+      { "target": "about", "label": "About" },
+      { "target": "publications", "label": "Publications" },
+      { "target": "contacts", "label": "Contacts" }
+    ]
+  },
+  "languageSwitcher": {
+    "ariaLabel": "Site language",
+    "ru": "Rus",
+    "en": "Eng"
+  },
+  "hero": {
+    "heading": "Dmitry Y. Shelgunov",
+    "role": "Business management systems expert",
+    "summary": "I build manageability where there is none: turnaround management, business process reengineering and a corporate culture that holds the result after I leave the project.",
+    "portrait": {
+      "src": "/images/portrait.svg",
+      "alt": "Dmitry Y. Shelgunov, business management systems expert",
+      "width": 720,
+      "height": 900
+    },
+    "tags": [
+      "Turnaround management",
+      "Process reengineering",
+      "Lean manufacturing",
+      "Corporate culture"
+    ],
+    "primaryAction": { "label": "Get in touch", "href": "#contacts" },
+    "secondaryAction": { "label": "Media publications", "href": "#publications" }
+  },
+  "about": {
+    "eyebrow": "About",
+    "heading": "Hard facts instead of a self-presentation",
+    "paragraphs": [
+      "I work with manufacturing and service companies that have outgrown their own management system. I step in where decisions are still made manually and profit depends on the owner being in the room.",
+      "The method never changes: capture how processes actually run, remove the waste, and lock the new logic into regulations and incentives. Results are measured in operating profit — and in whether the system holds once I am gone."
+    ],
+    "facts": [
+      { "value": "20+", "label": "years leading manufacturing and service companies" },
+      { "value": "35", "label": "reorganisation and turnaround projects delivered" },
+      { "value": "up to 27%", "label": "reduction in operating costs within the first year" },
+      { "value": "4,000+", "label": "employees managed in the largest projects" }
+    ],
+    "expertise": {
+      "heading": "Areas of work",
+      "items": [
+        {
+          "title": "Headcount optimisation",
+          "description": "Rebuilding the organisational structure and labour standards: removing duplicated functions and restoring the link between headcount, workload and payroll."
+        },
+        {
+          "title": "Lean manufacturing",
+          "description": "Lean principles applied on the real shop floor: value stream mapping, waste elimination, standardised operations and production control."
+        },
+        {
+          "title": "Business process reengineering",
+          "description": "A full rebuild of end-to-end processes — from request to settlement — with clear ownership, metrics and management reporting."
+        },
+        {
+          "title": "Turnaround management",
+          "description": "Stabilising a company under tight deadlines: restoring payment discipline, restructuring obligations and retaining the core team."
+        },
+        {
+          "title": "Corporate culture",
+          "description": "Moving values from a declaration into management practice: decision rules, feedback, performance review and leadership succession."
+        },
+        {
+          "title": "Management audit",
+          "description": "An independent diagnosis of the management system with a list of measurable decisions and implementation priorities for 3, 6 and 12 months."
+        }
+      ]
+    }
+  },
+  "publications": {
+    "eyebrow": "Media publications",
+    "heading": "Expertise in the business press",
+    "intro": "Articles on management systems, turnaround practice and corporate culture. Full texts are published on the outlets' own websites.",
+    "items": [
+      {
+        "id": "pub-01",
+        "title": "How an owner can step out of day-to-day management without losing profit",
+        "lead": "Stepping out of daily operations usually fails not because the managers are weak, but because there is no management loop that decides without the owner. The article walks through the sequence of handing over authority: from an inventory of decisions to escalation rules and a reporting system. It also covers the indicators that show a company is genuinely manageable. The material draws on reorganisation work in mid-sized manufacturing companies.",
+        "source": "Generalny Direktor",
+        "date": "2025-11-18",
+        "url": "https://www.gd.ru/",
+        "ctaLabel": "Read in Generalny Direktor",
+        "cover": {
+          "src": "/images/publications/pub-01.svg",
+          "alt": "Cover of the article \"How an owner can step out of day-to-day management without losing profit\"",
+          "width": 800,
+          "height": 500
+        }
+      },
+      {
+        "id": "pub-02",
+        "title": "Headcount optimisation without losing productivity: calculation instead of across-the-board cuts",
+        "lead": "Cutting headcount by a flat percentage almost always comes back as overtime growth and falling quality. The article sets out a calculated approach: operation standards, workload analysis by function, and a structure rebuilt around the real volume of work. It lists the typical mistakes that wipe out payroll savings within a single quarter. It also gives the criteria for deciding on each individual role.",
+        "source": "Generalny Direktor",
+        "date": "2025-09-02",
+        "url": "https://www.gd.ru/",
+        "ctaLabel": "Read in Generalny Direktor",
+        "cover": {
+          "src": "/images/publications/pub-02.svg",
+          "alt": "Cover of the article \"Headcount optimisation without losing productivity\"",
+          "width": 800,
+          "height": 500
+        }
+      },
+      {
+        "id": "pub-03",
+        "title": "A 90-day turnaround plan: what a CEO actually does in the first three months",
+        "lead": "The first ninety days decide whether a company enters a managed stabilisation or a prolonged decline. The material describes a strict sequence of steps: cash flow control, a review of obligations, product prioritisation and retention of key competencies. A separate section covers communication with the team and creditors, where mistakes cost more than operational ones. It is based on turnaround experience with industrial and service assets.",
+        "source": "Generalny Direktor",
+        "date": "2025-06-24",
+        "url": "https://www.gd.ru/",
+        "ctaLabel": "Read in Generalny Direktor",
+        "cover": {
+          "src": "/images/publications/pub-03.svg",
+          "alt": "Cover of the article \"A 90-day turnaround plan\"",
+          "width": 800,
+          "height": 500
+        }
+      },
+      {
+        "id": "pub-04",
+        "title": "Lean manufacturing in practice: where Lean works and where it becomes a ritual",
+        "lead": "Lean tools are often rolled out as a set of posters and meetings without changing how the flow is organised. The article separates the practices that deliver a measurable effect from those that turn into reporting for its own sake. It shows which area to start mapping and how to tie waste elimination to the incentive system. It also lists the signs that an implementation has stalled at the level of formalities.",
+        "source": "Generalny Direktor",
+        "date": "2025-04-15",
+        "url": "https://www.gd.ru/",
+        "ctaLabel": "Read in Generalny Direktor",
+        "cover": {
+          "src": "/images/publications/pub-04.svg",
+          "alt": "Cover of the article \"Lean manufacturing in practice\"",
+          "width": 800,
+          "height": 500
+        }
+      },
+      {
+        "id": "pub-05",
+        "title": "Business process reengineering: rebuilding the end-to-end flow, not drawing diagrams",
+        "lead": "Documenting processes changes nothing on its own: the diagrams live separately from the work. The article explains how to move from documentation to rebuilding the end-to-end flow, with a single point of ownership and measurable cycle time. It also covers the conflicts between functions that surface during the shift to a process model. Finally, it sets out the metrics for controlling the result after implementation.",
+        "source": "Generalny Direktor",
+        "date": "2025-02-11",
+        "url": "https://www.gd.ru/",
+        "ctaLabel": "Read in Generalny Direktor",
+        "cover": {
+          "src": "/images/publications/pub-05.svg",
+          "alt": "Cover of the article \"Business process reengineering\"",
+          "width": 800,
+          "height": 500
+        }
+      },
+      {
+        "id": "pub-06",
+        "title": "Corporate culture as a management tool, not a set of values on the wall",
+        "lead": "Culture only starts working when it is built into decision rules and into how managers are assessed. The material shows how to translate declared values into concrete management procedures: hiring, feedback, post-mortems, promotion. It also examines a case where a strong culture obstructs change and has to be rebuilt. The article gives the indicators that reveal the real state of the environment.",
+        "source": "VC.ru",
+        "date": "2025-10-07",
+        "url": "https://vc.ru/",
+        "ctaLabel": "Read on VC.ru",
+        "cover": {
+          "src": "/images/publications/pub-06.svg",
+          "alt": "Cover of the article \"Corporate culture as a management tool\"",
+          "width": 800,
+          "height": 500
+        }
+      },
+      {
+        "id": "pub-07",
+        "title": "Why management reporting fails to support decisions",
+        "lead": "Companies collect dozens of reports, yet decisions are still made on intuition. The article explains how management reporting differs from accounting reporting, and which indicators actually change managers' behaviour. It shows how to cut the set of metrics down to a working minimum and tie them to areas of responsibility. A separate section covers the management cycle itself: who decides, when, and on what basis.",
+        "source": "VC.ru",
+        "date": "2025-08-19",
+        "url": "https://vc.ru/",
+        "ctaLabel": "Read on VC.ru",
+        "cover": {
+          "src": "/images/publications/pub-07.svg",
+          "alt": "Cover of the article \"Why management reporting fails to support decisions\"",
+          "width": 800,
+          "height": 500
+        }
+      },
+      {
+        "id": "pub-08",
+        "title": "Middle management: the layer where change most often breaks down",
+        "lead": "Strategy stalls not at the level of decisions but at the level of line managers who have neither the tools nor the motive to execute it. The material describes how to diagnose that gap and what to change first: authority, targets or the people themselves. It covers the mechanics of involving middle management in change projects. It also gives criteria for assessing whether a manager is ready for a new role.",
+        "source": "VC.ru",
+        "date": "2025-05-13",
+        "url": "https://vc.ru/",
+        "ctaLabel": "Read on VC.ru",
+        "cover": {
+          "src": "/images/publications/pub-08.svg",
+          "alt": "Cover of the article \"Middle management: the layer where change breaks down\"",
+          "width": 800,
+          "height": 500
+        }
+      },
+      {
+        "id": "pub-09",
+        "title": "Management audit before a deal: what the management system shows that the accounts do not",
+        "lead": "Financial due diligence records the past but does not answer whether the company will hold its result after a change of owner. The article describes the scope of a management audit: concentration of decisions, process quality, dependence on individual people. It shows which findings most often change the valuation of an asset. It also lists the documents and interviews to start the diagnosis with.",
+        "source": "VC.ru",
+        "date": "2025-03-04",
+        "url": "https://vc.ru/",
+        "ctaLabel": "Read on VC.ru",
+        "cover": {
+          "src": "/images/publications/pub-09.svg",
+          "alt": "Cover of the article \"Management audit before a deal\"",
+          "width": 800,
+          "height": 500
+        }
+      }
+    ]
+  },
+  "contacts": {
+    "eyebrow": "Contacts",
+    "heading": "Direct contact",
+    "intro": "Call or write directly — no forms, no intermediaries.",
+    "items": [
+      {
+        "kind": "phone",
+        "label": "Phone",
+        "value": "+7 900 000-00-00",
+        "href": "tel:+79000000000"
+      },
+      {
+        "kind": "email",
+        "label": "Email",
+        "value": "mail@example.com",
+        "href": "mailto:mail@example.com"
+      },
+      {
+        "kind": "telegram",
+        "label": "Telegram",
+        "value": "@username",
+        "href": "https://t.me/username"
+      }
+    ],
+    "profiles": {
+      "heading": "Expert profiles",
+      "items": [
+        { "label": "VC.ru", "href": "https://vc.ru/" },
+        { "label": "Habr", "href": "https://habr.com/" },
+        { "label": "TenChat", "href": "https://tenchat.ru/" }
+      ]
+    },
+    "copyright": "© 2026 Dmitry Y. Shelgunov"
+  },
+  "structuredData": {
+    "name": "Dmitry Y. Shelgunov",
+    "jobTitle": "Expert in business management systems and turnaround management",
+    "description": "Building business management systems, turnaround management, business process reengineering, lean manufacturing, headcount optimisation and corporate culture.",
+    "sameAs": ["https://vc.ru/", "https://habr.com/", "https://tenchat.ru/"]
+  }
+}
