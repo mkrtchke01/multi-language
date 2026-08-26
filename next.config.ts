@@ -6,12 +6,8 @@ const nextConfig: NextConfig = {
   compress: true,
   images: {
     formats: ['image/avif', 'image/webp'],
-    // Заглушки обложек и портрета — векторные и лежат в /public, внешних
-    // источников нет. Жёсткий CSP и attachment-заголовок закрывают обычный
-    // риск SVG (встроенные скрипты), поэтому оптимизатор их пропускает.
-    dangerouslyAllowSVG: true,
-    contentDispositionType: 'attachment',
-    contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
+    // dangerouslyAllowSVG сознательно НЕ включаем: векторные заглушки идут
+    // мимо оптимизатора (см. ContentImage), а реальные фото будут растровыми.
   },
   async headers() {
     return [

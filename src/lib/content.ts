@@ -26,11 +26,24 @@ export function localePath(locale: Locale): string {
   return locale === DEFAULT_LOCALE ? '/' : `/${locale}`;
 }
 
-/** Канонический домен из окружения; в разработке — localhost. */
+/**
+ * Канонический домен. Порядок важен: свой домен из окружения, затем продакшн-
+ * домен Vercel (платформа подставляет его сама) и только потом localhost.
+ * Без фолбэка забытая переменная увела бы canonical и sitemap рабочего сайта
+ * на localhost — то есть сломала бы индексацию.
+ */
 export function getSiteUrl(): string {
-  const raw = process.env.NEXT_PUBLIC_SITE_URL?.trim();
-  if (!raw) return 'http://localhost:3000';
-  return raw.replace(/\/+$/, '');
+  const explicit = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  if (explicit) return stripTrailingSlash(explicit);
+
+  const vercelDomain = process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim();
+  if (vercelDomain) return stripTrailingSlash(`https://${vercelDomain}`);
+
+  return 'http://localhost:3000';
+}
+
+function stripTrailingSlash(value: string): string {
+  return value.replace(/\/+$/, '');
 }
 
 export function absoluteUrl(path: string): string {

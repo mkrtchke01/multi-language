@@ -1,5 +1,4 @@
-import Image from 'next/image';
-
+import { ContentImage } from './ContentImage';
 import type { Locale, PublicationsContent } from '@/lib/types';
 import { SectionHeading } from './SectionHeading';
 
@@ -50,11 +49,9 @@ export function Publications({
                 aria-hidden="true"
                 className="block overflow-hidden border-b border-paper-line"
               >
-                <Image
-                  src={item.cover.src}
+                <ContentImage
+                  image={item.cover}
                   alt=""
-                  width={item.cover.width}
-                  height={item.cover.height}
                   sizes="(min-width: 1024px) 24rem, (min-width: 640px) 50vw, 100vw"
                   className="aspect-16/10 w-full object-cover"
                 />

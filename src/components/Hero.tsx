@@ -1,5 +1,4 @@
-import Image from 'next/image';
-
+import { ContentImage } from './ContentImage';
 import type { HeroContent } from '@/lib/types';
 
 /**
@@ -55,11 +54,8 @@ export function Hero({ content }: { content: HeroContent }) {
               aria-hidden="true"
               className="absolute -top-3 -right-3 bottom-3 left-3 border border-brass/45"
             />
-            <Image
-              src={content.portrait.src}
-              alt={content.portrait.alt}
-              width={content.portrait.width}
-              height={content.portrait.height}
+            <ContentImage
+              image={content.portrait}
               priority
               sizes="(min-width: 1024px) 40vw, (min-width: 640px) 24rem, 100vw"
               className="relative aspect-4/5 w-full object-cover grayscale-[15%]"
