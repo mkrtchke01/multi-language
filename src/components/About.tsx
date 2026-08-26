@@ -4,7 +4,7 @@ import { SectionHeading } from './SectionHeading';
 /** Блок 2 — «Обо мне / Твёрдые факты»: выжимка опыта, цифры, направления. */
 export function About({ content }: { content: AboutContent }) {
   return (
-    <section id="about" className="scroll-mt-24 border-b border-paper-line py-20 lg:py-section">
+    <section id="about" className="border-b border-paper-line py-20 lg:py-section">
       <div className="container-page">
         <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
           <SectionHeading eyebrow={content.eyebrow} heading={content.heading} />

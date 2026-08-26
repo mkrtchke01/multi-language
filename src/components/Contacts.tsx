@@ -46,8 +46,18 @@ function ContactIcon({ kind }: { kind: ContactItem['kind'] }) {
  */
 export function Contacts({ content }: { content: ContactsContent }) {
   return (
-    <footer id="contacts" className="scroll-mt-24 bg-navy text-white">
-      <div className="container-page py-20 lg:py-section">
+    /*
+      Подвал — последний блок страницы, поэтому его высота решает, сможет ли
+      браузер довести анкорь «#contacts» до конца. Если блок ниже экрана,
+      скролл упирается в низ документа и над подвалом остаётся полоса
+      предыдущей секции. min-height ровно на «экран минус шапка» делает нужную
+      позицию достижимой, и полоса исчезает.
+    */
+    <footer
+      id="contacts"
+      className="flex min-h-[calc(100svh-4rem-1px)] flex-col bg-navy text-white"
+    >
+      <div className="container-page flex flex-1 flex-col py-20 lg:py-section">
         <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
           <SectionHeading
             eyebrow={content.eyebrow}
@@ -102,9 +112,15 @@ export function Contacts({ content }: { content: ContactsContent }) {
           </div>
         </div>
 
-        <p className="mt-16 border-t border-navy-line pt-8 text-xs tracking-wide text-white/55">
-          {content.copyright}
-        </p>
+        {/*
+          mt-auto прижимает копирайт к низу растянутого подвала, pt-16 держит
+          минимальный отступ от контактов, когда растягивать нечего.
+        */}
+        <div className="mt-auto pt-16">
+          <p className="border-t border-navy-line pt-8 text-xs tracking-wide text-white/55">
+            {content.copyright}
+          </p>
+        </div>
       </div>
     </footer>
   );

@@ -33,7 +33,7 @@ export function Publications({
   return (
     <section
       id="publications"
-      className="scroll-mt-24 bg-paper-tinted py-20 lg:py-section"
+      className="bg-paper-tinted py-20 lg:py-section"
     >
       <div className="container-page">
         <SectionHeading eyebrow={content.eyebrow} heading={content.heading} intro={content.intro} />
